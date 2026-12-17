@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<link rel="manifest" href="./manifest.json">
+
+<meta name="theme-color" content="#B9A0D0">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Seguimiento de Citas | Laigyine</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #E8DDF0, #DCCBEA, #CDB8DF);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.app {
+    width: 100%;
+    max-width: 390px;
+    min-height: 650px;
+    background: #F9F6FC;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(80,50,100,0.20);
+    position: relative;
+}
+
+/* ENCABEZADO */
+
+.header {
+    background: linear-gradient(135deg, #A98BC5, #C4A9D8, #D5BFE5);
+    padding: 35px 25px 65px;
+    color: white;
+    text-align: center;
+    border-radius: 0 0 35px 35px;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background: rgba(255,255,255,0.22);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+    font-size: 32px;
+}
+
+.header h1 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.header p {
+    font-size: 13px;
+    color: #FFFFFF;
+    line-height: 1.5;
+}
+
+/* CONTENIDO */
+
+.content {
+    padding: 25px;
+    margin-top: -35px;
+}
+
+/* TARJETA */
+
+.card {
+    background: white;
+    border-radius: 22px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(80,50,100,0.08);
+}
+
+.report-icon {
+    width: 75px;
+    height: 75px;
+    background: #F0E5F7;
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+    font-size: 38px;
+}
+
+.card h2 {
+    font-size: 19px;
+    color: #634879;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #887A95;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* BOTÓN PRINCIPAL */
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 17px;
+    background: linear-gradient(135deg, #DCC4E8, #C4A5D9);
+    color: #50365F;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 7px 18px rgba(150,110,175,0.20);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(150,110,175,0.30);
+}
+
+/* INFORMACIÓN */
+
+.info {
+    margin-top: 22px;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 5px;
+}
+
+.info-item {
+    text-align: center;
+}
+
+.info-item span {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.info-item p {
+    font-size: 11px;
+    color: #887A95;
+}
+
+/* PIE DE PÁGINA */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #A99BB3;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: #159957;
+    margin-top: 12px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 420px) {
+
+    body {
+        padding: 0;
+        background: #F9F6FC;
+    }
+
+    .app {
+        min-height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ENCABEZADO -->
+
+    <header class="header">
+
+        <div class="logo">
+            💅
+        </div>
+
+        <h1>Seguimiento de Citas de Uñas</h1>
+
+        <p>
+            Gestiona y consulta tus citas de manicura.
+            Realiza seguimiento a las reservas,
+            confirmaciones y disponibilidad de horarios
+            de manera rápida y sencilla.
+        </p>
+
+    </header>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="content">
+
+        <section class="card">
+
+            <div class="report-icon">
+                💅
+            </div>
+
+            <h2>Panel de Seguimiento de Citas</h2>
+
+            <p>
+                Accede a tu tablero interactivo y consulta
+                las citas programadas, indicadores,
+                estadísticas y estados de tus reservas
+                de manera rápida y sencilla.
+            </p>
+
+            <!-- BOTÓN DE ACCESO -->
+
+            <a
+                class="btn"
+                href="https://app.powerbi.com/view?r=eyJrIjoiNTlmYzUzZDAtNWIzNS00MmYxLWEwZjQtZTgwYzQ3OTNkOTg5IiwidCI6ImIwMzY0YmM1LTNiZmUtNDg2NC1hMmVkLTNlYmI2OGM2MDhhZCIsImMiOjR9"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span>📊</span>
+                ABRIR INFORME
+
+            </a>
+
+            <div class="status">
+                <span class="dot"></span>
+                Plataforma disponible
+            </div>
+
+        </section>
+
+
+        <!-- CARACTERÍSTICAS -->
+
+        <section class="info">
+
+            <div class="info-item">
+                <span>💅</span>
+                <p>Servicios</p>
+            </div>
+
+            <div class="info-item">
+                <span>📅</span>
+                <p>Reservas</p>
+            </div>
+
+            <div class="info-item">
+                <span>✨</span>
+                <p>Seguimiento</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer">
+
+        Plataforma de seguimiento y gestión de citas
+
+        <br>
+
+        © 2026 - Todos los derechos reservados
+
+    </footer>
+
+</div>
+
+<!-- SERVICE WORKER -->
+
+<script>
+
+if ("serviceWorker" in navigator) {
+
+    window.addEventListener("load", () => {
+
+        navigator.serviceWorker.register("./service-worker.js");
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
