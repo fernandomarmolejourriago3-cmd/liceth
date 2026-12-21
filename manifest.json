@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Mi Aplicación Power BI",
-  "short_name": "CRM uñas",
+  "short_name": "CRM Maquillaje",
   "description": "Aplicación de consulta de indicadores",
   "start_url": "./index.html",
   "scope": "./",
